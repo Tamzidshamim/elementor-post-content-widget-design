@@ -1,4 +1,4 @@
-# 🌿 SEO Post Design System (Elementor / WordPress)
+# SEO Post Design System (Elementor / WordPress)
 
 A modern, responsive, and premium **single post content design system** built for Elementor and WordPress websites.  
 Designed for clean typography, better readability, and SEO-friendly blog layout.
@@ -10,45 +10,45 @@ Designed for clean typography, better readability, and SEO-friendly blog layout.
 
 ---
 
-## 🚀 Features
+## Features
 
-### 🎨 UI/UX Design
+### UI/UX Design
 - Premium card-based blog layout
 - Soft shadows & modern spacing
 - Clean typography hierarchy
 - Beautiful heading design with accent border
 
-### 📱 Fully Responsive
+### Fully Responsive
 - Mobile optimized layout
 - Tablet adjustments included
 - Auto table horizontal scroll
 - Prevents content overflow issues
 
-### 🧠 Typography System
+### Typography System
 - Headings: **Poppins (Bold/Extra Bold)**
 - Body text: **Inter**
 - Smooth line-height for readability
 - Proper spacing for SEO content
 
-### 📊 Table Design
+### Table Design
 - Gradient table header
 - Zebra row styling
 - Hover effects
 - Mobile scroll support
 
-### 🔗 Links & Content Handling
+### Links & Content Handling
 - Smart link breaking (no overflow)
 - Strong hover animation
 - Clean inline content flow
 
-### 🧩 Elementor Compatible
+### Elementor Compatible
 - Works with:
   - Post Content Widget
   - Theme Post Content Widget
 - Prevents container overflow issues
 - Fully safe for Elementor layout system
 
-### 💡 Extra UI Elements
+### Extra UI Elements
 - Blockquote styled with gradient accent
 - Code block styling (dark theme)
 - Image rounded corners with shadow
@@ -56,7 +56,7 @@ Designed for clean typography, better readability, and SEO-friendly blog layout.
 
 ---
 
-## 🎯 Use Case
+## Use Case
 
 This design system is perfect for:
 - Blog websites
@@ -67,7 +67,7 @@ This design system is perfect for:
 
 ---
 
-## ⚙️ How to Use
+## How to Use
 
 1. Copy the `style.css` file
 2. Paste into:
