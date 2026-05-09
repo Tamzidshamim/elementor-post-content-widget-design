@@ -1,0 +1,413 @@
+/* =========================
+   SINGLE POST CONTENT DESIGN
+   Class: seo-post-design
+   Design by : Tamzid H Shamim
+========================= */
+
+.seo-post-design{
+  --brand-primary: #92c200;
+  --brand-secondary: #b8e83a;
+  --brand-dark: #15351f;
+  --brand-deep: #0f2416;
+  --brand-soft: #f7ffe8;
+  --text-main: #1f2937;
+  --text-light: #5b6472;
+  --border-color: #dff3b5;
+  --table-head-bg: linear-gradient(135deg, #92c200 0%, #6fa000 45%, #15351f 100%);
+  --card-bg: #ffffff;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --shadow-main: 0 12px 35px rgba(21, 53, 31, 0.10);
+  --shadow-soft: 0 8px 25px rgba(146, 194, 0, 0.14);
+
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.seo-post-design *,
+.seo-post-design *::before,
+.seo-post-design *::after{
+  box-sizing: border-box;
+}
+
+/* Main post content wrapper */
+.seo-post-design .elementor-widget-theme-post-content,
+.seo-post-design .elementor-widget-post-content,
+.seo-post-design .elementor-widget-container{
+  position: relative;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.seo-post-design .elementor-widget-theme-post-content .elementor-widget-container,
+.seo-post-design .elementor-widget-post-content .elementor-widget-container{
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-main);
+  padding: 40px;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Typography */
+.seo-post-design .elementor-widget-theme-post-content,
+.seo-post-design .elementor-widget-post-content{
+  color: var(--text-main);
+  font-size: 17px;
+  line-height: 1.9;
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.seo-post-design .elementor-widget-theme-post-content h1,
+.seo-post-design .elementor-widget-theme-post-content h2,
+.seo-post-design .elementor-widget-theme-post-content h3,
+.seo-post-design .elementor-widget-theme-post-content h4,
+.seo-post-design .elementor-widget-theme-post-content h5,
+.seo-post-design .elementor-widget-theme-post-content h6,
+.seo-post-design .elementor-widget-post-content h1,
+.seo-post-design .elementor-widget-post-content h2,
+.seo-post-design .elementor-widget-post-content h3,
+.seo-post-design .elementor-widget-post-content h4,
+.seo-post-design .elementor-widget-post-content h5,
+.seo-post-design .elementor-widget-post-content h6{
+  color: var(--brand-dark);
+  font-family: "Poppins", Sans-serif;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  margin-top: 28px;
+  margin-bottom: 14px;
+  position: relative;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.seo-post-design .elementor-widget-theme-post-content h2,
+.seo-post-design .elementor-widget-post-content h2{
+  font-size: 32px;
+  padding-left: 16px;
+}
+
+.seo-post-design .elementor-widget-theme-post-content h2:before,
+.seo-post-design .elementor-widget-post-content h2:before{
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 5px;
+  height: calc(100% - 12px);
+  border-radius: 20px;
+  background: linear-gradient(180deg, #92c200 0%, #6fa000 45%, #15351f 100%);
+}
+
+.seo-post-design .elementor-widget-theme-post-content h3,
+.seo-post-design .elementor-widget-post-content h3{
+  font-size: 25px;
+}
+
+.seo-post-design .elementor-widget-theme-post-content h4,
+.seo-post-design .elementor-widget-post-content h4{
+  font-size: 21px;
+}
+
+.seo-post-design .elementor-widget-theme-post-content p,
+.seo-post-design .elementor-widget-post-content p,
+.seo-post-design .elementor-widget-theme-post-content li,
+.seo-post-design .elementor-widget-post-content li{
+  font-family: "Inter", Sans-serif;
+  color: var(--text-main);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  white-space: normal;
+}
+
+.seo-post-design .elementor-widget-theme-post-content p,
+.seo-post-design .elementor-widget-post-content p{
+  margin-bottom: 18px;
+}
+
+.seo-post-design .elementor-widget-theme-post-content strong,
+.seo-post-design .elementor-widget-post-content strong{
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+/* Links Responsive Fix */
+.seo-post-design .elementor-widget-theme-post-content a,
+.seo-post-design .elementor-widget-post-content a,
+.seo-post-design a{
+  color: var(--brand-primary);
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s ease;
+
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+  white-space: normal !important;
+  line-break: anywhere;
+}
+
+.seo-post-design .elementor-widget-theme-post-content a:hover,
+.seo-post-design .elementor-widget-post-content a:hover,
+.seo-post-design a:hover{
+  color: var(--brand-dark);
+  border-bottom-color: var(--brand-primary);
+}
+
+/* Lists */
+.seo-post-design .elementor-widget-theme-post-content ul,
+.seo-post-design .elementor-widget-theme-post-content ol,
+.seo-post-design .elementor-widget-post-content ul,
+.seo-post-design .elementor-widget-post-content ol{
+  margin: 20px 0 20px 22px;
+  padding: 0;
+  max-width: 100%;
+}
+
+.seo-post-design .elementor-widget-theme-post-content ul li,
+.seo-post-design .elementor-widget-post-content ul li{
+  margin-bottom: 10px;
+}
+
+.seo-post-design .elementor-widget-theme-post-content ul li::marker,
+.seo-post-design .elementor-widget-post-content ul li::marker,
+.seo-post-design .elementor-widget-theme-post-content ol li::marker,
+.seo-post-design .elementor-widget-post-content ol li::marker{
+  color: var(--brand-primary);
+  font-weight: 700;
+}
+
+/* Blockquote */
+.seo-post-design .elementor-widget-theme-post-content blockquote,
+.seo-post-design .elementor-widget-post-content blockquote{
+  background: linear-gradient(135deg, rgba(146, 194, 0, 0.12) 0%, rgba(21, 53, 31, 0.05) 100%);
+  border-left: 5px solid var(--brand-primary);
+  padding: 24px 24px 24px 22px;
+  border-radius: 0 18px 18px 0;
+  margin: 28px 0;
+  box-shadow: var(--shadow-soft);
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+.seo-post-design .elementor-widget-theme-post-content blockquote p,
+.seo-post-design .elementor-widget-post-content blockquote p{
+  margin-bottom: 0;
+  color: var(--brand-dark);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Images */
+.seo-post-design .elementor-widget-theme-post-content img,
+.seo-post-design .elementor-widget-post-content img{
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(21, 53, 31, 0.12);
+  margin: 12px 0 18px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Table wrapper */
+.seo-post-design .elementor-widget-theme-post-content table,
+.seo-post-design .elementor-widget-post-content table{
+  width: 100% !important;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 28px 0;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  min-width: 100%;
+}
+
+/* Table head */
+.seo-post-design .elementor-widget-theme-post-content table thead th,
+.seo-post-design .elementor-widget-post-content table thead th,
+.seo-post-design .elementor-widget-theme-post-content table tr:first-child th,
+.seo-post-design .elementor-widget-post-content table tr:first-child th{
+  background: var(--table-head-bg);
+  color: #ffffff;
+  font-family: "Poppins", Sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 16px 18px;
+  text-align: left;
+  border: none;
+}
+
+/* Table cells */
+.seo-post-design .elementor-widget-theme-post-content table td,
+.seo-post-design .elementor-widget-theme-post-content table th,
+.seo-post-design .elementor-widget-post-content table td,
+.seo-post-design .elementor-widget-post-content table th{
+  padding: 15px 18px;
+  border-right: 1px solid #e7f5c8;
+  border-bottom: 1px solid #e7f5c8;
+  font-family: "Inter", Sans-serif;
+  font-size: 15px;
+  color: var(--text-main);
+  vertical-align: top;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.seo-post-design .elementor-widget-theme-post-content table tr td:last-child,
+.seo-post-design .elementor-widget-theme-post-content table tr th:last-child,
+.seo-post-design .elementor-widget-post-content table tr td:last-child,
+.seo-post-design .elementor-widget-post-content table tr th:last-child{
+  border-right: none;
+}
+
+.seo-post-design .elementor-widget-theme-post-content table tbody tr:last-child td,
+.seo-post-design .elementor-widget-post-content table tbody tr:last-child td{
+  border-bottom: none;
+}
+
+.seo-post-design .elementor-widget-theme-post-content table tbody tr:nth-child(even),
+.seo-post-design .elementor-widget-post-content table tbody tr:nth-child(even){
+  background: #fbfff2;
+}
+
+.seo-post-design .elementor-widget-theme-post-content table tbody tr:hover,
+.seo-post-design .elementor-widget-post-content table tbody tr:hover{
+  background: #f2ffd6;
+  transition: 0.3s ease;
+}
+
+/* Code */
+.seo-post-design .elementor-widget-theme-post-content code,
+.seo-post-design .elementor-widget-post-content code{
+  background: #f2ffd6;
+  color: var(--brand-dark);
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.seo-post-design .elementor-widget-theme-post-content pre,
+.seo-post-design .elementor-widget-post-content pre{
+  background: linear-gradient(135deg, #15351f 0%, #0f2416 100%);
+  color: #f7ffe8;
+  padding: 20px;
+  border-radius: 16px;
+  overflow: auto;
+  margin: 24px 0;
+  max-width: 100%;
+}
+
+/* HR */
+.seo-post-design .elementor-widget-theme-post-content hr,
+.seo-post-design .elementor-widget-post-content hr{
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #cfeaa0, transparent);
+  margin: 32px 0;
+}
+
+/* Elementor Container Overflow Fix */
+.seo-post-design .elementor-element,
+.seo-post-design .e-con,
+.seo-post-design .e-con-inner,
+.seo-post-design .elementor-container,
+.seo-post-design .elementor-column,
+.seo-post-design .elementor-widget-wrap{
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+/* Responsive */
+@media (max-width: 767px){
+  .seo-post-design .elementor-widget-theme-post-content .elementor-widget-container,
+  .seo-post-design .elementor-widget-post-content .elementor-widget-container{
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content,
+  .seo-post-design .elementor-widget-post-content{
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content h1,
+  .seo-post-design .elementor-widget-post-content h1{
+    font-size: 30px;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content h2,
+  .seo-post-design .elementor-widget-post-content h2{
+    font-size: 24px;
+    padding-left: 12px;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content h3,
+  .seo-post-design .elementor-widget-post-content h3{
+    font-size: 21px;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content h4,
+  .seo-post-design .elementor-widget-post-content h4{
+    font-size: 18px;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content a,
+  .seo-post-design .elementor-widget-post-content a,
+  .seo-post-design a{
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+    white-space: normal !important;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content table,
+  .seo-post-design .elementor-widget-post-content table{
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    border-radius: 14px;
+    max-width: 100%;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content table th,
+  .seo-post-design .elementor-widget-theme-post-content table td,
+  .seo-post-design .elementor-widget-post-content table th,
+  .seo-post-design .elementor-widget-post-content table td{
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content blockquote,
+  .seo-post-design .elementor-widget-post-content blockquote{
+    padding: 18px 16px 18px 16px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px){
+  .seo-post-design .elementor-widget-theme-post-content .elementor-widget-container,
+  .seo-post-design .elementor-widget-post-content .elementor-widget-container{
+    padding: 28px;
+  }
+
+  .seo-post-design .elementor-widget-theme-post-content h2,
+  .seo-post-design .elementor-widget-post-content h2{
+    font-size: 28px;
+  }
+}
